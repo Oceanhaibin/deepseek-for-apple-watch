@@ -1,0 +1,54 @@
+{
+  "sourceLanguage": "zh-Hans",
+  "strings": {
+    "点按开始提问": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap to ask"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "点按开始提问"
+          }
+        }
+      }
+    },
+    "DeepSeek 提问": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ask DeepSeek"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DeepSeek 提问"
+          }
+        }
+      }
+    },
+    "从表盘快速打开 DeepSeek 对话": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open DeepSeek from your watch face"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从表盘快速打开 DeepSeek 对话"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.1"
+}

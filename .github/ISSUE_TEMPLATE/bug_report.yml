@@ -1,0 +1,58 @@
+name: 报告一个问题
+description: 报告可复现的 Bug 或异常行为
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。提交前请先搜索是否已有相同 Issue，并**不要**粘贴 API Key、完整私人对话或包含真实密钥的构建产物。
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 问题描述
+      description: 发生了什么？你期望发生什么？
+      placeholder: 例如：思考模式开启后，回答区域没有显示思考过程。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 请写出尽可能简单的复现步骤。
+      placeholder: |
+        1. 打开 App
+        2. 点击「思考模式」切换到「高」
+        3. 发送消息
+        4. ...
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 设备与环境
+      description: Apple Watch 型号、watchOS 版本、Xcode 版本、App 版本/提交。
+      placeholder: |
+        Apple Watch: Ultra 3 (49mm)
+        watchOS: 26.4
+        Xcode: 26.6
+        App/Commit: main @ abc1234
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 截图、录屏或日志
+      description: 可选。请务必先遮挡 API Key、个人信息与私人对话。
+      render: shell
+    validations:
+      required: false
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已确认内容中不含 API Key、签名材料或敏感个人信息。
+          required: true
+        - label: 我已搜索现有 Issue，未找到相同问题。
+          required: true

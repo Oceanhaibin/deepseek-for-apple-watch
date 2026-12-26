@@ -1,0 +1,33 @@
+name: 功能建议
+description: 提出一个新功能或体验改进
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 使用场景与问题
+      description: 这个建议解决什么场景下的什么问题？
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望的方案
+      description: 你希望它如何工作？在 Apple Watch 小屏幕上的交互可以怎样安排？
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 备选方案或已有替代做法
+      description: 可选。是否有其他实现方式或临时解决办法？
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: 额外信息
+      description: 可选。截图、相关官方文档、类似产品体验等。
+    validations:
+      required: false

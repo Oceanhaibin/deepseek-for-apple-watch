@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: DeepSeek API 文档
+    url: https://api-docs.deepseek.com/
+    about: 接口、模型、思考模式与计费问题请先查阅官方文档
+  - name: DeepSeek 平台
+    url: https://platform.deepseek.com/
+    about: 获取 API Key、查看余额与账单
